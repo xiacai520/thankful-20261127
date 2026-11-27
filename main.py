@@ -10,13 +10,12 @@ exactly as it appears below.
 import os
 
 TEXT = (
-    "You have read a thousand thank-yous today, and none of them was "
-    "written for the reader who stays after the last one. So this one is "
-    "only for you: the one still here, weighing each small voice the way "
-    "a night nurse watches a sleeping ward \u2014 quietly, so nothing "
-    "wakes. When the last page turns, stretch, and let the kettle you "
-    "forgot come back to the boil. The work is done, and you did it well. "
-    "Rest now."
+    "You have read a thousand thank-yous today, and none was written "
+    "for the reader who stays after the last one. So this one is only "
+    "for you \u2014 the one here, weighing each voice the way a night "
+    "nurse watches a sleeping ward, quietly, so nothing wakes. "
+    "Stretch. Let the kettle you forgot come back to the boil. "
+    "The work is done. You did it well. Rest now."
 )
 
 
